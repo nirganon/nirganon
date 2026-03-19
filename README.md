@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @nirganon
-- 👀 I’m interested in money and sport
-- 🌱 I’m currently learning software testing
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+- 👀 I’m interested in Math, finance and sport
+- 🌱 I’m currently learning Computer Science
+- 📫 Reach me at nirganon@gmail.com
 
 <!---
 nirganon/nirganon is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
