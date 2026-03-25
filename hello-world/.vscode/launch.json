@@ -4,15 +4,14 @@
         {
             "type": "node",
             "request": "launch",
-            "name": "Debug TypeScript",
+            "name": "Debug TS",
             "runtimeArgs": [
-                " -r", "ts-node/register"
+                "-r",
+                "ts-node/register"
             ],
             "args": [
-                "${file}"
+                "${workspaceFolder}/src/index.ts"
             ],
-            "cwd": "${workspaceFolder}",
-            "internalConsoleOptions": "openOnSessionStart",
             "skipFiles": ["<node_internals>/**"]
         }
     ]
